@@ -47,7 +47,7 @@ You can click the Preview link to take a look at your changes.
 ---
 
 ## | Community Engagement
-- 👥 2026 曼陀號 - 官網開發人員(Next.js)
+- 👥 2026 曼陀號 - 網站開發人員(官網、技能交換平台)
 - 👥 2026 Vue.js Taiwan - 行銷組 組長
 - 👥 2025 COSCUP 議程組 組員
 
@@ -55,7 +55,6 @@ You can click the Preview link to take a look at your changes.
 
 ## | What I'm currently working on
 
-- Side Project: [Devfrontier Tech Community - 官網](https://github.com/devfrontierhq/devfrontier-website)
 - Side Project: [CareerCal 工作轉換評估工具](https://github.com/hangineer/Job-Eval-Worksheet)
 - Learning System Design - [我的筆記](https://github.com/hangineer/System-Design-Notes)
 
