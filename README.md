@@ -1,6 +1,6 @@
 ![](https://media.giphy.com/media/6W42KCwzXtPgfcGzsV/giphy.gif)
 
-Hi, my name is Hannah Wang, a Software Engineer in Taiwan 🇹🇼 
+Hi, my name is Hannah Wang, a Software Engineer from Taiwan 🇹🇼 
 
 - Email: [hanforwork896@gmail.com](mailto:hanforwork896@gmail.com)
 - LinkedIn: [Hannah Wang](https://www.linkedin.com/in/%E6%B6%B5-%E7%8E%8B-9b40b0242/)
