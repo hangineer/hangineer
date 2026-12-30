@@ -1,6 +1,6 @@
 ![](https://media.giphy.com/media/6W42KCwzXtPgfcGzsV/giphy.gif)
 
-Hi, my name is Hannah Wang, a Frontend Developer in Taiwan 🇹🇼 
+Hi, my name is Hannah Wang, a Software Engineer in Taiwan 🇹🇼 
 
 - Email: [hanforwork896@gmail.com](mailto:hanforwork896@gmail.com)
 - LinkedIn: [Hannah Wang](https://www.linkedin.com/in/%E6%B6%B5-%E7%8E%8B-9b40b0242/)
@@ -8,20 +8,16 @@ Hi, my name is Hannah Wang, a Frontend Developer in Taiwan 🇹🇼
 ## | Projects and Articles ##
 Projects
 
-* [故宮走走—展覽檢索暨策展網站](https://palacewalk.vercel.app/#/) (account & pwd: lora@gmail.com / lora123)
-* [Happy-Bird-Order-System 訂單管理系統](https://orderlists.netlify.app/) ([Login Info](https://github.com/hangineer/Happy-Bird-Order-System?tab=readme-ov-file#user-flow-%E7%94%A8%E6%88%B6%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B))
-* [宇你相遇—交友網站](https://github.com/hangineer/Dating-Website)
-* [19 Antique—古董網站](https://hangineer.github.io/Antique-Website/) (純靜態網站)
+* [CareerCal](https://careercal.hannahtw.com/) - Job offer evaluation tool that scores offers across 16 weighted factors, with Excel export (React 19, TypeScript, Tailwind CSS 4, Cloudflare Pages) ([Source](https://github.com/hangineer/Job-Eval-Worksheet))
+* [Discord Cron Job](https://github.com/hangineer/discord-cron-job) - Discord bot that automatically creates weekly threads (JavaScript)
+* [Happy Bird Order System](https://orderlists.netlify.app/) - Order management system with Docker and E2E testing (Vue 2, Pug, SCSS, Element UI) ([Login Info](https://github.com/hangineer/Happy-Bird-Order-System?tab=readme-ov-file#user-flow-%E7%94%A8%E6%88%B6%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B))
+* [The Mentorship Exchange](https://www.thementorship.tw/exchange) - Members-only skill exchange platform, built as a team. I worked on the landing page, initial architecture, database design, allowlist-based Google sign-in, and CI (Next.js 16, TypeScript, Tailwind CSS 4, Turso, Drizzle ORM, Auth.js) ([Source](https://github.com/thementorship-tw/thementorship-exchange-app))
 
 
 
 Articles 
-* [Medium 技術文章與生活分享](https://medium.com/@hanforworkandlife)
-* [IT邦幫忙(技術文章 & 2022 ~ 2024 鐵人賽）](https://ithelp.ithome.com.tw/users/20149362/ironman)
-
-
-Other
-* [資策會上課記錄和轉職小抒發](https://hangineer.github.io/)
+* [Iron TS Articles](https://github.com/hangineer/Iron-TS-Articles) - Beginner-friendly TypeScript guide from the 2024 Ironman Challenge
+* [System Design Notes](https://github.com/hangineer/System-Design-Notes) - Chinese notes on *System Design Interview: An Insider's Guide*
 
 <!---
 hangineer/hangineer is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -47,16 +43,14 @@ You can click the Preview link to take a look at your changes.
 ---
 
 ## | Community Engagement
-- 👥 2026 曼陀號 - 網站開發人員(官網、技能交換平台)
-- 👥 2026 Vue.js Taiwan - 行銷組 組長
-- 👥 2025 COSCUP 議程組 組員
+- 👥 2026 The Mentorship - Web Developer (Official Website & Skill Exchange Platform)
+* 👥 2026 Vue.js Taiwan - Marketing Team Lead
+* 👥 2025 COSCUP - Program Team Member
 
 --- 
 
 ## | What I'm currently working on
-
-- Side Project: [CareerCal 工作轉換評估工具](https://github.com/hangineer/Job-Eval-Worksheet)
-- Learning System Design - [我的筆記](https://github.com/hangineer/System-Design-Notes)
+* [hannahtw.com](https://github.com/hangineer/hannahtw.com) 🚧 WIP - My bilingual personal website, built with spec-driven development (SDD) and tested with Vitest, Playwright, and Lighthouse CI (Nuxt 4, TypeScript, Tailwind CSS 4, Reka UI, Cloudflare)
 
 <!---
 ## coding Badge
